@@ -22,6 +22,21 @@ This project is a proof-of-concept for an AI-powered agent that analyzes the hea
         git clone https://github.com/GauravASY/IPSec_Tunnel_Agent_v2.git
         cd IPSec_Tunnel_Agent_v2
         ```
+    * Create a virtual environment:
+        ```bash
+        python -m venv .venv
+        ```
+
+    * Activate the virtual environment:
+    - On Windows:
+        ```bash
+        .venv\Scripts\activate
+        ```
+    - On macOS and Linux:
+        ```bash
+        source .venv/bin/activate
+        ```
+
     *   Install the required Python packages:
         ```bash
         pip install -r requirements.txt
