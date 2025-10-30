@@ -19,8 +19,8 @@ This project is a proof-of-concept for an AI-powered agent that analyzes the hea
 2.  **Installation:**
     *   Clone the repository:
         ```bash
-        git clone https://github.com/your-username/Cert-POC-v2.git
-        cd Cert-POC-v2
+        git clone https://github.com/GauravASY/IPSec_Tunnel_Agent_v2.git
+        cd IPSec_Tunnel_Agent_v2
         ```
     *   Install the required Python packages:
         ```bash
