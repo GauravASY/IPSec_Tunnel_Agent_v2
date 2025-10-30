@@ -28,11 +28,11 @@ This project is a proof-of-concept for an AI-powered agent that analyzes the hea
         ```
 
     * Activate the virtual environment:
-    - On Windows:
+        On Windows:
         ```bash
         .venv\Scripts\activate
         ```
-    - On macOS and Linux:
+         On macOS and Linux:
         ```bash
         source .venv/bin/activate
         ```
